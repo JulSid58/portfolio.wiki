@@ -9,6 +9,14 @@
 
 ### Инструменты
 
+* Devtools
+* Postman
+* HTML
+* CSS
+* SQL
+* Charles
+* Fiddler
+
 ### Мои проекты
 
 ### Тест-кейсы
