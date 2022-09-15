@@ -16,6 +16,8 @@
 * SQL
 * Charles
 * Fiddler
-
-
-
+* Allure
+* SoapUI
+* Github
+* Jira
+* Confluence
