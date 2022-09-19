@@ -9,15 +9,21 @@
 
 ### Инструменты
 
-* Devtools
-* Postman
-* HTML
-* CSS
-* SQL
-* Charles
-* Fiddler
-* Allure
-* SoapUI
-* Github
-* Jira
-* Confluence
+- **Jira** – создание тестовой документации
+- **API-тестирование**
+    - Postman GET, POST, PUT, PATCH запросы
+    - Charles, Fiddler – чтение запросов, подмена кода ответа, подмена тела ответа
+    - SoapUI – проверка работоспособности API-методов
+- **Web-тестирование**
+    - Клиент-серверная архитектура
+    - Chrome DevTools
+- **Тест-дизайн -** знание и применение техник при выполнении тестовых заданий
+- **SQL -** операторы SELECT, JOIN
+- **Allure**
+    - изучение структуры кейсов в компании Quacode
+    - написание тест-кейсов
+- **Git - основные команды -** git commit, git add, git config, git pull, git push, git branch
+
+- **Confluence -** ведение документации
+
+- **Bash -** основные команды **-** cd, ls, cat, touch
